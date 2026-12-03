@@ -22,8 +22,8 @@ Here, `n` represents the input size and `q` represents the number of queries.
 
 The screenshot below shows the accepted results for all five required problems.
 
-![Accepted results for all five problems](accepted-submissions.png)
+![Accepted results for all five problems](accepted-submissions.jpeg)
 
 ## HackerRank Badge
 
-![Problem Solving 3-Star badge](problem-solving-3-star.png)
+![Problem Solving 3-Star badge](problem-solving-3-star.jpeg)
